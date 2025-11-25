@@ -1,0 +1,31 @@
+/* Simple styles for the To-Do list */
+:root{
+  --max-width:780px;
+  --accent:#2b8aef;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI, Roboto, Arial, sans-serif;background:#f7f9fb;color:#111;margin:24px}
+.container{max-width:var(--max-width);margin:0 auto;padding:18px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(13,20,30,0.06)}
+h1{margin-top:0}
+.task-form{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.field{display:flex;flex-direction:column}
+.field label{font-size:0.9rem;color:var(--muted);margin-bottom:4px}
+#titleInput,#descInput{padding:8px;border:1px solid #e5e7eb;border-radius:6px}
+#descInput{min-height:60px;resize:vertical}
+#addTaskBtn{align-self:flex-start;padding:8px 12px;background:var(--accent);color:#fff;border:none;border-radius:6px;cursor:pointer}
+#addTaskBtn:hover{opacity:0.95}
+.task-list{display:flex;flex-direction:column;gap:10px}
+.task{padding:12px;border:1px solid #eef2f7;border-radius:6px;display:flex;flex-direction:column;gap:8px;background:#fff}
+.task-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.task-title{font-weight:600;font-size:1rem;margin:0}
+.task-desc{margin:0;color:#374151}
+.task-actions{display:flex;gap:6px}
+.task-actions button{padding:6px 8px;border-radius:6px;border:1px solid #e6e9ee;background:#fff;cursor:pointer}
+.task-actions button.primary{background:var(--accent);color:#fff;border:none}
+.task-actions button.danger{border-color:#fca5a5}
+.task .meta{display:flex;gap:8px;align-items:center}
+.completed{text-decoration:line-through;opacity:0.7}
+.small{font-size:0.85rem;color:var(--muted)}
+/* small mobile friendly */
+@media (max-width:480px){.container{margin:8px;padding:12px}}
